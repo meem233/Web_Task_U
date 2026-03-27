@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mushfika Islam Meem | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home">Mushfika Islam Meem</a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">
+        Toggle theme
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Hi, I’m <span class="accent">Mushfika Islam Meem</span></h1>
+          <p class="tagline">Web Developer | UI-focused | Detail-oriented</p>
+
+          <p class="lead">
+            I like building modern, responsive interfaces and small tools that make everyday tasks easier.
+            I care about clean layout, consistent styling, and writing code that’s easy to understand and improve.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+            <a class="btn btn-ghost" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+
+          <ul class="hero-stats" aria-label="Highlights">
+            <li><strong>Responsive</strong><span>Mobile-first layouts</span></li>
+            <li><strong>Clean UI</strong><span>Consistent design</span></li>
+            <li><strong>Practical</strong><span>Useful features</span></li>
+          </ul>
+        </div>
+
+        <aside class="panel">
+          <h3>Core Skills</h3>
+          <ul class="chips">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            <li>UI/UX</li><li>Problem Solving</li><li>Teamwork</li>
+          </ul>
+
+          <hr class="sep" />
+
+          <p class="panel-text">
+            I’m continuously learning and improving—especially around accessibility, performance,
+            and creating experiences that feel simple and polished.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Projects</h2>
+          <p>
+            A few selected projects that highlight my interest in thoughtful UI, real-world features,
+            and clean, maintainable code.
+          </p>
+        </header>
+
+        <div class="toolbar" role="region" aria-label="Project filters">
+          <div id="filterBar" class="filterbar"></div>
+
+          <div class="toolbar-right">
+            <input id="searchBox" class="search" type="search" placeholder="Search projects…" aria-label="Search projects" />
+            <span id="resultCount" class="pill" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div id="projectGrid" class="grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Contact</h2>
+          <p>
+            Want to collaborate, ask a question, or share an opportunity? Send a message and I’ll get back to you.
+          </p>
+        </header>
+
+        <!-- No backend: form is for UI + validation only -->
+        <form id="contactForm" class="form" novalidate>
+          <div class="form-row">
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" />
+              <small class="error" data-error-for="name"></small>
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" />
+              <small class="error" data-error-for="email"></small>
+            </label>
+          </div>
+
+          <label>
+            Subject
+            <input type="text" name="subject" />
+            <small class="error" data-error-for="subject"></small>
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="6"></textarea>
+            <small class="error" data-error-for="message"></small>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send</button>
+            <button class="btn btn-ghost" type="button" id="clearBtn">Clear</button>
+            <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> Mushfika Islam Meem</p>
+      <a class="footer-link" href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
